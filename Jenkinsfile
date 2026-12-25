@@ -72,7 +72,7 @@ pipeline {
         
         stage('Build') {
             steps {
-                echo "=== Stage: Build with Java ${JAVA_VERSION} ==="
+                echo "==== Stage: Build with Java ${JAVA_VERSION} ==="
                 script {
                     try {
                         sh '''
