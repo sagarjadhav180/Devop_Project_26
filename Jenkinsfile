@@ -211,7 +211,7 @@ pipeline {
         
         stage('Quality Checks') {
             steps {
-                echo "=== Stage: Quality Checks ==="
+                echo "===== Stage: Quality Checks ==="
                 script {
                     try {
                         sh '''
